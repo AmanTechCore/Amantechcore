@@ -1,16 +1,39 @@
-## Hi there 👋
+👋 Hi, I'm Aman Singh!
 
-<!--
-**AmanTechCore/Amantechcore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 BCA Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to AmanTechCore — my personal space for learning, building and exploring technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🙋‍♂️ About Me
+
+- 🎓 BCA First Year Student at Allenhouse Business School.
+- 🌱 Currently learning Programming and Web Development.
+- 💡 Interested in Software Development and Technology.
+- 🚀 Building my coding journey one step at a time.
+- 🎯 Goal: Become a skilled Software Developer.
+
+📚 Currently Learning
+
+- C Programming
+- HTML
+- CSS
+- Computer Fundamentals
+
+🎯 2027 Goals
+
+- Improve my programming skills.
+- Build beginner-friendly projects.
+- Learn Web Development.
+- Contribute to GitHub projects.
+- Gain practical experience through internships.
+
+🌐 Connect With Me
+
+- GitHub: https://github.com/Amantechcore
+- LinkedIn: [Add your LinkedIn Profile URL]
+
+---
+
+💙 Keep Learning. Keep Building. Keep Growing.
+
+Every expert was once a beginner.
