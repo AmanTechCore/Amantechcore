@@ -55,13 +55,14 @@ goal: Software Developer
 
 ## 💼 Connect With Me
 
-<p align="center">
-  <a href="YOUR_Github_PROFILE_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<h3 align="left">💻 GitHub Profile</h3>
+
+<p align="left">
+  <a href="https://github.com/amantechcore" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
----
  <p align="left">
   <a href="https://www.linkedin.com/in/amantechcore/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
