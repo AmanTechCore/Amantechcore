@@ -1,39 +1,59 @@
-👋 Hi, I'm Aman Singh!
+👋 Hey, I'm Aman Singh!
 
 💻 BCA Student | Aspiring Software Developer
 
-Welcome to AmanTechCore — my personal space for learning, building and exploring technology.
+Welcome to AmanTechCore — Where curiosity meets technology!
 
-🙋‍♂️ About Me
-
-- 🎓 BCA First Year Student at Allenhouse Business School.
-- 🌱 Currently learning Programming and Web Development.
-- 💡 Interested in Software Development and Technology.
-- 🚀 Building my coding journey one step at a time.
-- 🎯 Goal: Become a skilled Software Developer.
-
-📚 Currently Learning
-
-- C Programming
-- HTML
-- CSS
-- Computer Fundamentals
-
-🎯 2027 Goals
-
-- Improve my programming skills.
-- Build beginner-friendly projects.
-- Learn Web Development.
-- Contribute to GitHub projects.
-- Gain practical experience through internships.
-
-🌐 Connect With Me
-
-- GitHub: https://github.com/Amantechcore
-- LinkedIn: [Add your LinkedIn Profile URL]
+I believe in learning, experimenting and building something better every day. 🚀
 
 ---
 
-💙 Keep Learning. Keep Building. Keep Growing.
+🚀 About Me
 
-Every expert was once a beginner.
+- 🎓 BCA First Year Student at Allenhouse Business School.
+- 💻 Exploring the world of Programming and Technology.
+- 🌱 Currently learning programming fundamentals and Web Development.
+- 🎯 Working towards becoming a Software Developer.
+- 🔍 Interested in building useful and creative projects.
+
+---
+
+🌱 Currently Learning
+
+- 💻 C Programming
+- 🌐 HTML (HyperText Markup Language)
+- 🎨 CSS (Cascading Style Sheets)
+- 🖥️ Computer Fundamentals
+
+📚 Learning something new every day and improving my technical knowledge.
+
+---
+
+🎯 My Goals
+
+- 📚 Strengthen my programming fundamentals.
+- 💡 Build my first real-world projects.
+- 🌐 Improve my Web Development knowledge.
+- 🤝 Learn collaboration through GitHub.
+- 💼 Prepare for future internships and placements.
+
+---
+
+📊 GitHub Statistics
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Amantechcore&show_icons=true&theme=tokyonight)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Amantechcore&layout=compact&theme=tokyonight)
+
+---
+
+🤝 Connect With Me
+
+- 💻 GitHub: "@Amantechcore" (https://github.com/Amantechcore)
+- 💼 LinkedIn: Add your LinkedIn profile here.
+
+---
+
+💙 Explore. Build. Innovate. Repeat.
+
+Keep Learning. Keep Growing. Keep Coding! 🚀
