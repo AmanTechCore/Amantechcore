@@ -63,6 +63,15 @@ goal: Software Developer
 
 ---
 
+## 📧 Gmail
+
+<p align="center">
+  <a href="mailto:amansingh89155@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,100:004e92&height=120&section=footer&text=Explore.%20Build.%20Innovate.&fontColor=ffffff&fontSize=22" alt="Explore. Build. Innovate." />
 </p>
