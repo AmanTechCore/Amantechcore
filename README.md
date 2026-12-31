@@ -63,6 +63,12 @@ goal: Software Developer
 
 ---
 
+<p align="left">
+  <a href="https://www.linkedin.com/in/amantechcore/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
 ## 📧 Gmail
 
 <p align="center">
